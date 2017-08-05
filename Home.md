@@ -10,3 +10,5 @@
   * Again some smaller updates - https://github.com/stek29/tl-schema/blob/master/l36/schema.tl
   * Channels and supergroups - https://github.com/stek29/tl-schema/blob/master/l38/schema.tl
 
+* Check non-functional version in the API-29 branches
+  * Fix missing signal-slot events
